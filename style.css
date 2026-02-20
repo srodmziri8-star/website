@@ -1,0 +1,289 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 350px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    color: #fff;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #fff;
+    color: #fff;
+    outline: none;
+}
+
+.input-box label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #ccc;
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    top: -12px;
+    font-size: 12px;
+    color: #ff4081;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #ff4081;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e73370;
+}
+
+.register {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #ff4081;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid transparent;
+    background: transparent;
+    color: #ff4081;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s ease;
+    box-shadow: 0 0 5px #ff4081;
+}
+
+/* hover effect */
+button:hover {
+    transform: translateY(-6px); /* move up */
+    border: 2px solid #ff4081;
+    box-shadow:
+        0 0 5px #6c0ca3,
+        0 0 15px #ff4081,
+        0 0 30px #2111b1,
+        0 0 60px #ff4081;
+    color: #fff;
+    background: rgba(255, 64, 129, 0.1);
+}
+
+
+.login-box {
+    position: relative;
+    width: 360px;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.85);
+    border-radius: 14px;
+    color: #fff;
+    z-index: 1;
+    overflow: hidden;
+}
+
+
+.login-box::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(
+        270deg,
+        #ff0080,
+        #7928ca,
+        #00f0ff,
+        #00ff85,
+        #ff0080
+    );
+    background-size: 600% 600%;
+    border-radius: 16px;
+    z-index: -1;
+    animation: neonMove 8s linear infinite;
+    filter: blur(8px);
+}
+
+.login-box::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: rgba(0, 0, 0, 0.9);
+    border-radius: 12px;
+    z-index: -1;
+}
+@keyframes neonMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+.login-box::before {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    background: linear-gradient(
+        270deg,
+        #ff0080,
+        #7928ca,
+        #00f0ff,
+        #00ff85,
+        #ff0080
+    );
+    background-size: 600% 600%;
+    border-radius: 16px;
+    z-index: -1;
+    animation: neonMove 8s linear infinite;
+
+    filter: blur(10px);
+    opacity: 0;                     /* start hidden */
+    transition: opacity 0.6s ease;  /* SMOOTH fade */
+}
+.login-box:hover::before {
+    opacity: 1;
+}
+.login-box {
+    transition: transform 0.4s ease;
+}
+
+.login-box:hover {
+    transform: scale(1.02);
+}
+.login-box::before {
+    opacity: 0.6;
+}
+
+.login-box:hover::before {
+    opacity: 1;
+}
+
+
+/* smooth hover glow */
+.login-box:hover {
+    box-shadow:
+        0 0 15px #ff4081,
+        0 0 30px #ff4081,
+        0 0 60px rgba(255, 64, 129, 0.8),
+        0 0 100px rgba(255, 64, 129, 0.6);
+}
+
+
+.fx-rings::before{
+    animation: ring-expand;
+}
+
+
+/* =========================
+   MAIN PAGE STYLE
+========================= */
+
+.main-page {
+    position: absolute;
+    text-align: center;
+    color: #fff;
+    opacity: 0;
+    transform: translateY(40px);
+    pointer-events: none;
+    transition: 0.8s ease;
+}
+
+.main-page.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.main-page h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    color: #ff4081;
+    text-shadow: 0 0 15px #ff4081;
+}
+
+.main-page p {
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+#logout {
+    width: 160px;
+}
+
+
+
+.main-page {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translateY(40px);
+    text-align: center;
+    color: #fff;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.8s ease;
+}
+
+.main-page.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(0);
+    pointer-events: auto;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
